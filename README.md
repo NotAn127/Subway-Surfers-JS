@@ -11,8 +11,8 @@
 #### ESC: Pause
 
 ## Subway Surfers Games
-### [Zurich](https://coolan127gamer.github.io/Subway-Surfers-JS/Games/Zurich)
-### [Houston](https://coolan127gamer.github.io/Subway-Surfers-JS/Games/Houston/)
-### [Monaco](https://coolan127gamer.github.io/Subway-Surfers-JS/Games/Monaco/)
-### [San Francisco](https://coolan127gamer.github.io/Subway-Surfers-JS/Games/San%20Francisco/)
-### [Berlin](https://coolan127gamer.github.io/Subway-Surfers-JS/Games/Berlin/)
+### [Zurich](https://notan127.github.io/Subway-Surfers-JS/Games/Zurich)
+### [Houston](https://notan127.github.io/Subway-Surfers-JS/Games/Houston/)
+### [Monaco](https://notan127.github.io/Subway-Surfers-JS/Games/Monaco/)
+### [San Francisco](https://notan127.github.io/Subway-Surfers-JS/Games/San%20Francisco/)
+### [Berlin](https://notan127.github.io/Subway-Surfers-JS/Games/Berlin/)
